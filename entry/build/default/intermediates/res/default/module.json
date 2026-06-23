@@ -25,7 +25,7 @@
 		"type":	"entry",
 		"description":	"$string:module_desc",
 		"mainElement":	"EntryAbility",
-		"deviceTypes":	["phone"],
+		"deviceTypes":	["phone", "tablet"],
 		"deliveryWithInstall":	true,
 		"installationFree":	false,
 		"pages":	"$profile:main_pages",
@@ -47,20 +47,6 @@
 				"labelId":	16777219,
 				"startWindowIconId":	16777249,
 				"startWindowBackgroundId":	16777223
-			}],
-		"extensionAbilities":	[{
-				"name":	"EntryFormAbility",
-				"srcEntry":	"./ets/entryformability/EntryFormAbility.ets",
-				"label":	"$string:EntryFormAbility_label",
-				"description":	"$string:EntryFormAbility_desc",
-				"type":	"form",
-				"metadata":	[{
-						"name":	"ohos.extension.form",
-						"resource":	"$profile:form_config",
-						"resourceId":	16777251
-					}],
-				"labelId":	16777221,
-				"descriptionId":	16777220
 			}],
 		"packageName":	"entry",
 		"virtualMachine":	"ark12.0.6.0",

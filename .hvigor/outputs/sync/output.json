@@ -26,29 +26,6 @@
         "BUILD_OPTION": {
           "debuggable": true
         }
-      },
-      "ohosTest": {
-        "SOURCE_ROOT": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\src\\ohosTest",
-        "RESOURCES_PATH": [
-          "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\src\\ohosTest\\resources"
-        ],
-        "BUILD_PATH": {
-          "OUTPUT_PATH": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\outputs\\ohosTest",
-          "INTERMEDIA_PATH": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\intermediates\\loader_out\\ohosTest",
-          "JS_LITE_ASSETS_PATH": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
-          "RES_PATH": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\intermediates\\res\\ohosTest",
-          "RES_PROFILE_PATH": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
-          "WORKER_LOADER": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
-          "MANIFEST_JSON": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\intermediates\\manifest\\ohosTest",
-          "OUTPUT_METADATA_JSON": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\intermediates\\hap_metadata\\ohosTest\\output_metadata.json",
-          "SOURCE_MAP_DIR": "C:\\Users\\wqs07\\Desktop\\calculator-master\\entry\\build\\default\\intermediates\\source_map\\ohosTest"
-        },
-        "BUILD_OPTION": {
-          "debuggable": true
-        }
       }
     },
     "BUILD_OPTION": {
@@ -62,10 +39,8 @@
       "buildOption": {},
       "targets": [
         {
-          "name": "default"
-        },
-        {
-          "name": "ohosTest"
+          "name": "default",
+          "runtimeOS": "HarmonyOS"
         }
       ]
     },

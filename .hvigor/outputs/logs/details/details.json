@@ -7,14 +7,11 @@
         "INCLUDE_IN_BUILD": true,
         "IS_COMMAND_LINE_ENTRY_MODULE": true,
         "MODULE_TYPE": "entry",
-        "INCREMENTAL_TASKS": {
-          "COMPILE_ARKTS": false
-        },
-        "IS_INCREMENTAL_MODULE": false
+        "IS_INCREMENTAL_MODULE": true
       }
     ],
     "NATIVE_COMPILER": "Default",
-    "IS_FULL_BUILD": true,
+    "IS_FULL_BUILD": false,
     "BUILD_MODE": "debug"
   },
   "HVIGOR": {
@@ -24,38 +21,22 @@
     "IS_HVIGORFILE_TYPE_CHECK": false,
     "TASK_TIME": {
       "923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf": {
-        "PreBuild": 163986200,
-        "CreateModuleInfo": 1234100,
-        "GenerateMetadata": 4141300,
-        "ConfigureCmake": 309400,
-        "MergeProfile": 5285600,
-        "CreateBuildProfile": 5833700,
-        "PreCheckSyscap": 823600,
-        "GeneratePkgContextInfo": 8494200,
-        "ProcessIntegratedHsp": 1120500,
-        "BuildNativeWithCmake": 323200,
-        "MakePackInfo": 6664600,
-        "SyscapTransform": 1809200,
-        "ProcessProfile": 828957400,
-        "ProcessRouterMap": 5425700,
-        "ProcessShareConfig": 2961200,
-        "ProcessStartupConfig": 1760300,
-        "BuildNativeWithNinja": 1810800,
-        "ProcessResource": 7137300,
-        "GenerateLoaderJson": 15246800,
-        "ProcessLibs": 6064200,
-        "CompileResource": 820722800,
-        "DoNativeStrip": 3003500,
-        "BuildJS": 4167100,
-        "CacheNativeLibs": 1432982300,
-        "CompileArkTS": 8750210400,
-        "GeneratePkgModuleJson": 3465200,
-        "ProcessCompiledResources": 727400,
-        "PackageHap": 448590400,
-        "PackingCheck": 6906500,
-        "SignHap": 1763200,
-        "CollectDebugSymbol": 1375600,
-        "assembleHap": 200500
+        "PreBuild": 23719000,
+        "CreateModuleInfo": 869200,
+        "ConfigureCmake": 279500,
+        "PreCheckSyscap": 258700,
+        "GeneratePkgContextInfo": 4659500,
+        "ProcessIntegratedHsp": 554200,
+        "BuildNativeWithCmake": 191200,
+        "SyscapTransform": 3362000,
+        "ProcessStartupConfig": 1608900,
+        "BuildNativeWithNinja": 727500,
+        "BuildJS": 3066200,
+        "ProcessCompiledResources": 654200,
+        "PackingCheck": 5589200,
+        "SignHap": 1932100,
+        "CollectDebugSymbol": 1263900,
+        "assembleHap": 182900
       }
     },
     "APIS": [
@@ -66,7 +47,7 @@
       "ENABLE_CPP_FUNCTION_LEVEL_INCREMENTAL": false
     },
     "CONFIG_PROPERTIES": {},
-    "BUILD_ID": "202605121708556810",
-    "TOTAL_TIME": 13811881000
+    "TOTAL_TIME": 433316400,
+    "BUILD_ID": "202606231623042550"
   }
 }
